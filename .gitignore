@@ -6,6 +6,9 @@ __pycache__/
 venv/
 env/
 
+# Claude Code (config local)
+.claude/
+
 # Editores / SO
 .vscode/
 .idea/

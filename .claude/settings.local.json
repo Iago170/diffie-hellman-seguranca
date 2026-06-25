@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(python -c \"import sympy; print\\('sympy ok'\\)\" 2>&1)",
-      "PowerShell(python diffie_hellman.py 2>&1)"
-    ]
-  }
-}
